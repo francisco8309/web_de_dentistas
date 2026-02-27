@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica Dental Sonrisa Perfecta</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="logo.webp">
+    <link rel="shortcut icon" href="logo.webp" type="image/x-icon">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<div class="logo">Sonrisa Perfecta</div>
+
+<div class="menu-toggle" id="menu-toggle">☰</div>
+
+<nav id="nav">
+<ul>
+<li><a href="#servicios">Servicios</a></li>
+<li><a href="#equipo">Equipo</a></li>
+<li><a href="#testimonios">Testimonios</a></li>
+<li><a href="#citas">Citas</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Tu sonrisa en las mejores manos</h1>
+<p>Atención profesional, tecnología moderna y un equipo humano comprometido con tu bienestar.</p>
+<a href="#citas" class="btn">Agendar Cita</a>
+</div>
+<img src="https://png.pngtree.com/png-clipart/20220615/original/pngtree-dental-clinic-logo-dentist-tooth-png-image_8036613.png" alt="Dentista atendiendo paciente">
+</section>
+
+<section id="servicios" class="servicios">
+<h2>Nuestros Servicios</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://lh3.googleusercontent.com/hr6Nqz9a32dWYbF3IgSwEagty2iOwoCL4u_ayX5syTKW9srVMNPg8TG4SJrCoWX0dlzFo8Aa1DGekjAKQmAyADsi4xnCxzW6zyysWkwqzXjsslQnikyx3PxUmy6TiOv-uEKY1qS9MacLXdS_G1lzQso" alt="imagen de Limpieza Dental">
+<h3>Limpieza Dental</h3>
+<p>Eliminamos placa y sarro para mantener tu sonrisa saludable.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe" alt="imagen de Ortodoncia">
+<h3>Ortodoncia</h3>
+<p>Corrección de la alineación dental con técnicas modernas.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe" alt="imagen de Ortodoncia">
+<h3>Ortodoncia</h3>
+<p>Corrección de la alineación dental con técnicas modernas.</p>
+</div>
+
+<div class="card">
+<img src="https://images.squarespace-cdn.com/content/v1/5b91733c9772ae9bb38e47c0/2b6b7e8b-0d8b-4a4b-9e76-b46d1ca9c0e6/removable-partial-denture-medically-accurate-toothgenerative-ai.jpg" alt="imagen de Implantes Dentales">
+<h3>Implantes</h3>
+<p>Soluciones duraderas para reemplazar piezas dentales.</p>
+</div>
+
+</div>
+</section>
+
+<section id="equipo" class="equipo">
+<h2>Nuestro Equipo</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="imagen de laura gomez">
+<h3>Dra. Laura Gómez</h3>
+<p>Especialista en Ortodoncia</p>
+</div>
+<div class="card">
+<img src="https://www.clinicaconsulta.com.mx/upload/service/VctLmHQkGUVSi6JPBcG48sGV44AD0GKeuIfA1S6m.jpeg" alt="imagen de carlos mendez">
+<h3>Dr. Carlos Pérez</h3>
+<p>Implantología</p>
+</div>
+</div>
+</section>
+
+<section id="testimonios" class="testimonios">
+<h2>Lo que dicen nuestros pacientes</h2>
+<div class="cards">
+<div class="card">
+<p>"Excelente atención y resultados increíbles. Muy recomendados."</p>
+<h4>María Fernández</h4>
+</div>
+<div class="card">
+<p>"Profesionales y muy amables. Me sentí seguro todo el tiempo."</p>
+<h4>Juan Torres</h4>
+</div>
+</div>
+</section>
+
+<section id="citas" class="citas">
+<h2>Agendar Cita</h2>
+
+<form action="https://formsubmit.co/fr228588@gmail.com" method="POST">
+    <input type="hidden" name="_next" value="https://69a21222e83754e49faf3369--beamish-platypus-302bb8.netlify.app//volver.html">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_subject" value="Nueva Cita Clínica Dental">
+
+    <input type="text" name="Nombre" placeholder="Nombre completo" required>
+    <input type="email" name="Email" placeholder="Correo electrónico" required>
+    <input type="tel" name="Telefono" placeholder="Número de teléfono" required>
+    <input type="date" name="Fecha" required>
+
+    <select name="Servicio" required>
+        <option value="">Seleccionar servicio</option>
+        <option>Limpieza Dental</option>
+        <option>Blanqueamiento</option>
+        <option>Ortodoncia</option>
+        <option>Implantes Dentales</option>
+    </select>
+
+    <textarea name="Mensaje" placeholder="Mensaje adicional"></textarea>
+
+    <button type="submit" class="btn">Confirmar Cita</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 Clínica Dental Sonrisa Perfecta - Todos los derechos reservados</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,269 @@
+
+/* ================= RESET ================= */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins', sans-serif;
+background:#f4f9ff;
+color:#333;
+line-height:1.6;
+}
+
+img{
+max-width:100%;
+display:block;
+}
+
+section{
+padding:80px 8%;
+}
+
+h2{
+text-align:center;
+margin-bottom:50px;
+font-size:32px;
+color:#0d6efd;
+}
+
+/* ================= HEADER ================= */
+header{
+position:fixed;
+top:0;
+width:100%;
+background:#0d6efd;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+z-index:1000;
+}
+
+.logo{
+font-weight:700;
+font-size:22px;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+.menu-toggle{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+/* ================= HERO ================= */
+.hero{
+margin-top:100px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:40px;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero img {
+    max-width: 300px;
+    border-radius: 50px;
+}
+
+.hero h1{
+font-size:42px;
+color:#0d6efd;
+margin-bottom:20px;
+}
+
+.hero p{
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+background:#0d6efd;
+color:white;
+padding:12px 25px;
+border-radius:6px;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn:hover{
+background:#084298;
+}
+
+.hero img{
+flex:1;
+border-radius:15px;
+}
+
+/* ================= GRID ================= */
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+transition:.3s ease;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* ================= SERVICIOS ================= */
+.servicios .card img{
+height:200px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.servicios h3{
+color:#0d6efd;
+margin-bottom:10px;
+}
+
+/* ================= EQUIPO ================= */
+.equipo{
+background:#e9f3ff;
+}
+
+.equipo .card img{
+width:140px;
+height:140px;
+border-radius:50%;
+object-fit:cover;
+margin:0 auto 15px;
+}
+
+.equipo h3{
+color:#0d6efd;
+}
+
+/* ================= TESTIMONIOS ================= */
+.testimonios{
+background:#f4f9ff;
+}
+
+.testimonios .card{
+font-style:italic;
+}
+
+.testimonios h4{
+margin-top:15px;
+color:#0d6efd;
+}
+
+/* ================= FORMULARIO ================= */
+.citas{
+background:#e9f3ff;
+}
+
+form{
+max-width:600px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+form input,
+form select,
+form textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+form button{
+width:100%;
+border:none;
+cursor:pointer;
+background:#0d6efd;
+color:white;
+padding:12px;
+border-radius:6px;
+transition:.3s;
+}
+
+form button:hover{
+background:#084298;
+}
+
+/* ================= FOOTER ================= */
+footer{
+background:#0d6efd;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.menu-toggle{
+display:block;
+}
+
+nav{
+position:absolute;
+top:100%;
+left:0;
+width:100%;
+background:#0d6efd;
+max-height:0;
+overflow:hidden;
+transition:0.3s ease;
+}
+
+nav.active{
+max-height:300px;
+}
+
+nav ul{
+flex-direction:column;
+padding:20px 0;
+text-align:center;
+}
+
+nav ul li{
+margin:10px 0;
+}
+
+}
